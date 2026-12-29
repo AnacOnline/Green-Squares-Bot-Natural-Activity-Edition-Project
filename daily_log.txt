@@ -3848,3 +3848,25 @@ Results: {"X": 12, "O": 11, "draws": 27}
 Q-table states: {"X": 2830, "O": 2866}
 =============================================
 
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-29
+Timestamp: 2026-12-29T02:50:57.453060+00:00
+
+OVERALL STATISTICS
+Total matches: 7600
+X wins: 1769
+O wins: 1870
+X losses: 1870
+O losses: 1769
+Draws: 3961
+
+LATEST SESSION
+Timestamp: 2026-12-29T02:50:57.033204+00:00
+Matches played: 50
+Results: {"X": 9, "O": 10, "draws": 31}
+Q-table states: {"X": 2843, "O": 2875}
+=============================================
+
