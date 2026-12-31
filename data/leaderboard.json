@@ -1,13 +1,13 @@
 {
   "X": {
-    "wins": 1907,
-    "losses": 1981,
-    "draws": 4262
+    "wins": 1923,
+    "losses": 1989,
+    "draws": 4288
   },
   "O": {
-    "wins": 1981,
-    "losses": 1907,
-    "draws": 4262
+    "wins": 1989,
+    "losses": 1923,
+    "draws": 4288
   },
-  "total_matches": 8150
+  "total_matches": 8200
 }
